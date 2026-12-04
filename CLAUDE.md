@@ -21,7 +21,7 @@ D:\one_day_one_ai\
 
 ### 第一步：抓取最新文章
 
-用 curl 從第 1 頁起依序抓取, 存到 scratchpad 暫存目錄, 直到回傳 404 或該頁無文章為止(2026-10-27 時共 6 頁), 再以 Python 解析每頁所有文章的標題, 發布時間, 連結 URL:
+用 curl 從第 1 頁起依序抓取, 存到 scratchpad 暫存目錄, 直到回傳 404 或該頁無文章為止(2026-12-04 時共 7 頁), 再以 Python 解析每頁所有文章的標題, 發布時間, 連結 URL:
 
 - `https://www.bnext.com.tw/tags/%E4%B8%80%E5%A4%A9%E4%B8%80AI`
 - `https://www.bnext.com.tw/tags/%E4%B8%80%E5%A4%A9%E4%B8%80AI?page=2`
