@@ -1,8 +1,8 @@
 # 一天一AI — 文章摘要總覽
 
 > 來源：[數位時代「一天一AI」專欄](https://www.bnext.com.tw/tags/%E4%B8%80%E5%A4%A9%E4%B8%80AI)  
-> 整理日期：2026-12-02  
-> 共計 206 篇文章，涵蓋 AI 提示詞技巧、工具應用、職場效率等主題。
+> 整理日期：2026-12-04  
+> 共計 208 篇文章，涵蓋 AI 提示詞技巧、工具應用、職場效率等主題。
 
 ---
 
@@ -10,10 +10,10 @@
 
 | 項目 | 數量 |
 |------|------|
-| 文章總數 | 206 篇 |
-| 本次新增 | 3 篇 |
+| 文章總數 | 208 篇 |
+| 本次新增 | 2 篇 |
 | 主題分類 | 8 大類 |
-| 更新日期 | 2026-12-02 |
+| 更新日期 | 2026-12-04 |
 
 ---
 
@@ -21,7 +21,14 @@
 
 保留最近 2 次更新新增的文章, 發布時間為抓取當下的相對時間.
 
-### 2026-12-02 本次新增 (3 篇)
+### 2026-12-04 本次新增 (2 篇)
+
+| 標題 | 發布時間 | 分類 | 連結 |
+|------|----------|------|------|
+| AI把新人工作做掉了，判斷力怎麼練？3個提示詞找出企劃盲點，主管回饋秒變檢查清單 | 1小時前 | 職場效率 / 提示詞技巧 | [閱讀](https://www.bnext.com.tw/article/93346/ai-workplace-judgment-practice) |
+| AI生的文案總是很普通？試試這兩個提示詞，從顧客回饋找出更有感的文案切角 | 1天前 | 提示詞技巧 / 職場效率 | [閱讀](https://www.bnext.com.tw/article/93324/ai-customer-feedback-copywriting) |
+
+### 2026-12-02 前次新增 (3 篇)
 
 | 標題 | 發布時間 | 分類 | 連結 |
 |------|----------|------|------|
@@ -29,18 +36,13 @@
 | 我把10份會議紀錄交給AI檢討，抓出團隊漏掉的3件事！附兩段實用提示詞 | 1天前 | 職場效率 / 提示詞技巧 | [閱讀](https://www.bnext.com.tw/article/93276/ai-project-review-prompt) |
 | 用Gemini做員工資料查詢網站！學習時數、補助讓同事自助查，不必分享整份試算表 | 2天前 | 工具應用 / 職場效率 | [閱讀](https://www.bnext.com.tw/article/93262/gemini-google-apps-script-employee-dashboard) |
 
-### 2026-11-27 前次新增 (2 篇)
-
-| 標題 | 發布時間 | 分類 | 連結 |
-|------|----------|------|------|
-| 年度策略怎麼訂？用AI「策略分析室」先看外部變化，再推演4種未來 | 23分前 | 職場效率 / AI 隱私安全＆企業策略 | [閱讀](https://www.bnext.com.tw/article/93234/ai-strategy-room-workflow) |
-| 不必學Antigravity也能自動化！教你用Gemini寫Apps Script，搞定新人試用期提醒 | 12小時前 | 工具應用 / 職場效率 | [閱讀](https://www.bnext.com.tw/article/93231/apps-script-gemini-new-hire-reminder) |
-
 ---
 
 ## 主題分類
 
 ### 提示詞技巧（Prompt Engineering）
+- [AI把新人工作做掉了，判斷力怎麼練？3個提示詞找出企劃盲點，主管回饋秒變檢查清單](https://www.bnext.com.tw/article/93346/ai-workplace-judgment-practice)
+- [AI生的文案總是很普通？試試這兩個提示詞，從顧客回饋找出更有感的文案切角](https://www.bnext.com.tw/article/93324/ai-customer-feedback-copywriting)
 - [ChatGPT、Claude自訂指令怎麼寫？3個重點教你判斷，工作背景該放指令、專案還是新任務？](https://www.bnext.com.tw/article/93300/20261201-profile-instructions)
 - [我把10份會議紀錄交給AI檢討，抓出團隊漏掉的3件事！附兩段實用提示詞](https://www.bnext.com.tw/article/93276/ai-project-review-prompt)
 - [請AI讀網頁、PDF，小心它被「惡意下指令」！6個防護重點一次看](https://www.bnext.com.tw/article/93186/ai-prompt-injection-security-tips)
@@ -191,6 +193,8 @@
 - [用Gemini追WBC中華隊賽事超方便！3步驟把賽程排進你的Google行事曆](https://www.bnext.com.tw/article/90211/wbc-gemini-google-calendar-tutorial)
 
 ### 職場效率（Workplace Productivity）
+- [AI把新人工作做掉了，判斷力怎麼練？3個提示詞找出企劃盲點，主管回饋秒變檢查清單](https://www.bnext.com.tw/article/93346/ai-workplace-judgment-practice)
+- [AI生的文案總是很普通？試試這兩個提示詞，從顧客回饋找出更有感的文案切角](https://www.bnext.com.tw/article/93324/ai-customer-feedback-copywriting)
 - [我把10份會議紀錄交給AI檢討，抓出團隊漏掉的3件事！附兩段實用提示詞](https://www.bnext.com.tw/article/93276/ai-project-review-prompt)
 - [用Gemini做員工資料查詢網站！學習時數、補助讓同事自助查，不必分享整份試算表](https://www.bnext.com.tw/article/93262/gemini-google-apps-script-employee-dashboard)
 - [年度策略怎麼訂？用AI「策略分析室」先看外部變化，再推演4種未來](https://www.bnext.com.tw/article/93234/ai-strategy-room-workflow)
