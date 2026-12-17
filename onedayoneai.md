@@ -1,8 +1,8 @@
 # 一天一AI — 文章摘要總覽
 
 > 來源：[數位時代「一天一AI」專欄](https://www.bnext.com.tw/tags/%E4%B8%80%E5%A4%A9%E4%B8%80AI)  
-> 整理日期：2026-12-11  
-> 共計 212 篇文章，涵蓋 AI 提示詞技巧、工具應用、職場效率等主題。
+> 整理日期：2026-12-17  
+> 共計 216 篇文章，涵蓋 AI 提示詞技巧、工具應用、職場效率等主題。
 
 ---
 
@@ -10,10 +10,10 @@
 
 | 項目 | 數量 |
 |------|------|
-| 文章總數 | 212 篇 |
+| 文章總數 | 216 篇 |
 | 本次新增 | 4 篇 |
 | 主題分類 | 8 大類 |
-| 更新日期 | 2026-12-11 |
+| 更新日期 | 2026-12-17 |
 
 ---
 
@@ -21,7 +21,16 @@
 
 保留最近 2 次更新新增的文章, 發布時間為抓取當下的相對時間.
 
-### 2026-12-11 本次新增 (4 篇)
+### 2026-12-17 本次新增 (4 篇)
+
+| 標題 | 發布時間 | 分類 | 連結 |
+|------|----------|------|------|
+| 跟海外同事開會，漏聽一段怎麼辦？讓Claude加入Google Meet，當場用中文講給你聽 | 21小時前 | 工具應用 / 職場效率 / 翻譯與語言 | [閱讀](https://www.bnext.com.tw/article/93525/claude-meetings-google-meet-guide) |
+| 孩子不愛寫生字，他用Claude Code做出國語遊戲！6個技巧教你把需求變成實用工具 | 1天前 | 工具應用 / 提示詞技巧 / 生活應用 | [閱讀](https://www.bnext.com.tw/article/93515/claude-code-app-building-prompt-tips) |
+| 不敢把Gmail交給AI？教你申請Muse專屬信箱，不必開放整個信箱也能整理帳單 | 2天前 | 工具應用 / AI 隱私安全＆企業策略 | [閱讀](https://www.bnext.com.tw/article/93482/meta-muse-mail-email-security-guide) |
+| Muse超實用用法！教你用Muse讀FB、Threads貼文，一次整理成可追蹤的靈感庫 | 5天前 | 工具應用 / 生活應用 | [閱讀](https://www.bnext.com.tw/article/93462/meta-muse-organize-facebook-threads-instagram-saves) |
+
+### 2026-12-11 前次新增 (4 篇)
 
 | 標題 | 發布時間 | 分類 | 連結 |
 |------|----------|------|------|
@@ -30,18 +39,12 @@
 | Antigravity 的「非工程師」入門教學！讓AI整理整個資料夾，報價單、會議紀錄都能做成總覽 | 2天前 | 工具應用 / 職場效率 | [閱讀](https://www.bnext.com.tw/article/93387/google-antigravity-knowledge-work-guide) |
 | AI能做的事，比你想的更多！3個提問方向，找出以前做不到的工作新解法 | 4天前 | 提示詞技巧 / 職場效率 | [閱讀](https://www.bnext.com.tw/article/93371/ai-workflow-new-solutions) |
 
-### 2026-12-04 前次新增 (2 篇)
-
-| 標題 | 發布時間 | 分類 | 連結 |
-|------|----------|------|------|
-| AI把新人工作做掉了，判斷力怎麼練？3個提示詞找出企劃盲點，主管回饋秒變檢查清單 | 1小時前 | 職場效率 / 提示詞技巧 | [閱讀](https://www.bnext.com.tw/article/93346/ai-workplace-judgment-practice) |
-| AI生的文案總是很普通？試試這兩個提示詞，從顧客回饋找出更有感的文案切角 | 1天前 | 提示詞技巧 / 職場效率 | [閱讀](https://www.bnext.com.tw/article/93324/ai-customer-feedback-copywriting) |
-
 ---
 
 ## 主題分類
 
 ### 提示詞技巧（Prompt Engineering）
+- [孩子不愛寫生字，他用Claude Code做出國語遊戲！6個技巧教你把需求變成實用工具](https://www.bnext.com.tw/article/93515/claude-code-app-building-prompt-tips)
 - [AI能做的事，比你想的更多！3個提問方向，找出以前做不到的工作新解法](https://www.bnext.com.tw/article/93371/ai-workflow-new-solutions)
 - [AI把新人工作做掉了，判斷力怎麼練？3個提示詞找出企劃盲點，主管回饋秒變檢查清單](https://www.bnext.com.tw/article/93346/ai-workplace-judgment-practice)
 - [AI生的文案總是很普通？試試這兩個提示詞，從顧客回饋找出更有感的文案切角](https://www.bnext.com.tw/article/93324/ai-customer-feedback-copywriting)
@@ -101,6 +104,10 @@
 - [這樣做，不必再幫AI擦屁股！一句「萬用提示詞」，幫你維持高效工作流](https://www.bnext.com.tw/article/90299/ai-workflow-step-plan-optimization)
 
 ### 工具應用（Tools）
+- [跟海外同事開會，漏聽一段怎麼辦？讓Claude加入Google Meet，當場用中文講給你聽](https://www.bnext.com.tw/article/93525/claude-meetings-google-meet-guide)
+- [孩子不愛寫生字，他用Claude Code做出國語遊戲！6個技巧教你把需求變成實用工具](https://www.bnext.com.tw/article/93515/claude-code-app-building-prompt-tips)
+- [不敢把Gmail交給AI？教你申請Muse專屬信箱，不必開放整個信箱也能整理帳單](https://www.bnext.com.tw/article/93482/meta-muse-mail-email-security-guide)
+- [Muse超實用用法！教你用Muse讀FB、Threads貼文，一次整理成可追蹤的靈感庫](https://www.bnext.com.tw/article/93462/meta-muse-organize-facebook-threads-instagram-saves)
 - [不用再翻對話！教你用Claude做「追蹤進度表」，誰負責、何時追一眼看懂](https://www.bnext.com.tw/article/93431/claude-artifact-desktop-app-guide)
 - [新人訓練不用重講！用Gemini Notebook做可搜尋、可打勾的交接手冊](https://www.bnext.com.tw/article/93433/gemini-notebook-new-employee-handbook)
 - [Antigravity 的「非工程師」入門教學！讓AI整理整個資料夾，報價單、會議紀錄都能做成總覽](https://www.bnext.com.tw/article/93387/google-antigravity-knowledge-work-guide)
@@ -198,6 +205,7 @@
 - [用Gemini追WBC中華隊賽事超方便！3步驟把賽程排進你的Google行事曆](https://www.bnext.com.tw/article/90211/wbc-gemini-google-calendar-tutorial)
 
 ### 職場效率（Workplace Productivity）
+- [跟海外同事開會，漏聽一段怎麼辦？讓Claude加入Google Meet，當場用中文講給你聽](https://www.bnext.com.tw/article/93525/claude-meetings-google-meet-guide)
 - [不用再翻對話！教你用Claude做「追蹤進度表」，誰負責、何時追一眼看懂](https://www.bnext.com.tw/article/93431/claude-artifact-desktop-app-guide)
 - [新人訓練不用重講！用Gemini Notebook做可搜尋、可打勾的交接手冊](https://www.bnext.com.tw/article/93433/gemini-notebook-new-employee-handbook)
 - [Antigravity 的「非工程師」入門教學！讓AI整理整個資料夾，報價單、會議紀錄都能做成總覽](https://www.bnext.com.tw/article/93387/google-antigravity-knowledge-work-guide)
@@ -288,6 +296,7 @@
 - [5個研討會翻譯避坑指南！AI 中翻英怎麼翻才對？搭配NotebookLM更好用](https://www.bnext.com.tw/article/90453/seminar-ai-translation-pitfalls)
 
 ### 翻譯與語言（Translation & Language）
+- [跟海外同事開會，漏聽一段怎麼辦？讓Claude加入Google Meet，當場用中文講給你聽](https://www.bnext.com.tw/article/93525/claude-meetings-google-meet-guide)
 - [想讓孩子對英文有好感？我寫了一份ChatGPT語音陪玩指示，不考試也不糾正](https://www.bnext.com.tw/article/92912/chatgpt-parent-child-english-play)
 - [AI味怎麼去除？「去AI味改稿師」skill幫你潤稿，還能學你的寫作風格](https://www.bnext.com.tw/article/92556/remove-ai-writing-style-chatgpt-claude-skill)
 - [文藻翻譯系主任推薦！5步驟讓AI當你的英語口說家教，附發音、面試、口譯實戰提示詞](https://www.bnext.com.tw/article/90644/ai-english-speaking-coach-tips)
@@ -332,6 +341,8 @@
 - [智慧手錶這3個數字最值得跟AI討論！醫師分享實用問法，打造客製化「AI健康教練」](https://www.bnext.com.tw/article/90607/ai-health-watch-data-guide)
 
 ### 生活應用
+- [孩子不愛寫生字，他用Claude Code做出國語遊戲！6個技巧教你把需求變成實用工具](https://www.bnext.com.tw/article/93515/claude-code-app-building-prompt-tips)
+- [Muse超實用用法！教你用Muse讀FB、Threads貼文，一次整理成可追蹤的靈感庫](https://www.bnext.com.tw/article/93462/meta-muse-organize-facebook-threads-instagram-saves)
 - [Claude把圍棋作業變遊戲！不會寫程式，也能做出5關兒童陪練](https://www.bnext.com.tw/article/92988/claude-artifacts-go-practice-game-for-kids)
 - [不會下圍棋，也能陪孩子練棋？她把AI設定成「圍棋家教」，看作業、出題都包了](https://www.bnext.com.tw/article/92970/ai-go-practice-for-kids)
 - [想讓孩子對英文有好感？我寫了一份ChatGPT語音陪玩指示，不考試也不糾正](https://www.bnext.com.tw/article/92912/chatgpt-parent-child-english-play)
@@ -354,6 +365,7 @@
 - [用Gemini追WBC中華隊賽事超方便！3步驟把賽程排進你的Google行事曆](https://www.bnext.com.tw/article/90211/wbc-gemini-google-calendar-tutorial)
 
 ### AI 隱私安全 ＆ 企業策略
+- [不敢把Gmail交給AI？教你申請Muse專屬信箱，不必開放整個信箱也能整理帳單](https://www.bnext.com.tw/article/93482/meta-muse-mail-email-security-guide)
 - [年度策略怎麼訂？用AI「策略分析室」先看外部變化，再推演4種未來](https://www.bnext.com.tw/article/93234/ai-strategy-room-workflow)
 - [請AI讀網頁、PDF，小心它被「惡意下指令」！6個防護重點一次看](https://www.bnext.com.tw/article/93186/ai-prompt-injection-security-tips)
 - [公司個資不能丟給AI，問卷怎麼分析？請AI做離線小工具，先換代號、再找洞察](https://www.bnext.com.tw/article/93136/ai-offline-personal-data-masking-tool)
