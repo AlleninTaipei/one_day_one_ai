@@ -1,8 +1,8 @@
 # 一天一AI — 文章摘要總覽
 
 > 來源：[數位時代「一天一AI」專欄](https://www.bnext.com.tw/tags/%E4%B8%80%E5%A4%A9%E4%B8%80AI)  
-> 整理日期：2026-12-17  
-> 共計 216 篇文章，涵蓋 AI 提示詞技巧、工具應用、職場效率等主題。
+> 整理日期：2026-12-24  
+> 共計 219 篇文章，涵蓋 AI 提示詞技巧、工具應用、職場效率等主題。
 
 ---
 
@@ -10,10 +10,10 @@
 
 | 項目 | 數量 |
 |------|------|
-| 文章總數 | 216 篇 |
-| 本次新增 | 4 篇 |
+| 文章總數 | 219 篇 |
+| 本次新增 | 3 篇 |
 | 主題分類 | 8 大類 |
-| 更新日期 | 2026-12-17 |
+| 更新日期 | 2026-12-24 |
 
 ---
 
@@ -21,7 +21,15 @@
 
 保留最近 2 次更新新增的文章, 發布時間為抓取當下的相對時間.
 
-### 2026-12-17 本次新增 (4 篇)
+### 2026-12-24 本次新增 (3 篇)
+
+| 標題 | 發布時間 | 分類 | 連結 |
+|------|----------|------|------|
+| 想讓同仁多用AI，又怕個資外洩？參考勞動部指引，6步驟訂出部門AI使用守則 | 2天前 | AI 隱私安全＆企業策略 / 職場效率 | [閱讀](https://www.bnext.com.tw/article/93605/ai-usage-policy-team-manager-guide) |
+| 全公司都要AI化，我該從哪裡開始？先問自己4個問題，重新設計工作流程 | 3天前 | 職場效率 / AI 隱私安全＆企業策略 | [閱讀](https://www.bnext.com.tw/article/93581/ai-workflow-redesign-4-questions) |
+| 請AI想點子，怎麼老是想到你做過的事？我用「奔馳法」找出13個新做法 | 1星期前 | 提示詞技巧 / 職場效率 | [閱讀](https://www.bnext.com.tw/article/93536/ai-scamper-brainstorming-guide) |
+
+### 2026-12-17 前次新增 (4 篇)
 
 | 標題 | 發布時間 | 分類 | 連結 |
 |------|----------|------|------|
@@ -30,20 +38,12 @@
 | 不敢把Gmail交給AI？教你申請Muse專屬信箱，不必開放整個信箱也能整理帳單 | 2天前 | 工具應用 / AI 隱私安全＆企業策略 | [閱讀](https://www.bnext.com.tw/article/93482/meta-muse-mail-email-security-guide) |
 | Muse超實用用法！教你用Muse讀FB、Threads貼文，一次整理成可追蹤的靈感庫 | 5天前 | 工具應用 / 生活應用 | [閱讀](https://www.bnext.com.tw/article/93462/meta-muse-organize-facebook-threads-instagram-saves) |
 
-### 2026-12-11 前次新增 (4 篇)
-
-| 標題 | 發布時間 | 分類 | 連結 |
-|------|----------|------|------|
-| 不用再翻對話！教你用Claude做「追蹤進度表」，誰負責、何時追一眼看懂 | 1天前 | 工具應用 / 職場效率 | [閱讀](https://www.bnext.com.tw/article/93431/claude-artifact-desktop-app-guide) |
-| 新人訓練不用重講！用Gemini Notebook做可搜尋、可打勾的交接手冊 | 2天前 | 工具應用 / 職場效率 | [閱讀](https://www.bnext.com.tw/article/93433/gemini-notebook-new-employee-handbook) |
-| Antigravity 的「非工程師」入門教學！讓AI整理整個資料夾，報價單、會議紀錄都能做成總覽 | 2天前 | 工具應用 / 職場效率 | [閱讀](https://www.bnext.com.tw/article/93387/google-antigravity-knowledge-work-guide) |
-| AI能做的事，比你想的更多！3個提問方向，找出以前做不到的工作新解法 | 4天前 | 提示詞技巧 / 職場效率 | [閱讀](https://www.bnext.com.tw/article/93371/ai-workflow-new-solutions) |
-
 ---
 
 ## 主題分類
 
 ### 提示詞技巧（Prompt Engineering）
+- [請AI想點子，怎麼老是想到你做過的事？我用「奔馳法」找出13個新做法](https://www.bnext.com.tw/article/93536/ai-scamper-brainstorming-guide)
 - [孩子不愛寫生字，他用Claude Code做出國語遊戲！6個技巧教你把需求變成實用工具](https://www.bnext.com.tw/article/93515/claude-code-app-building-prompt-tips)
 - [AI能做的事，比你想的更多！3個提問方向，找出以前做不到的工作新解法](https://www.bnext.com.tw/article/93371/ai-workflow-new-solutions)
 - [AI把新人工作做掉了，判斷力怎麼練？3個提示詞找出企劃盲點，主管回饋秒變檢查清單](https://www.bnext.com.tw/article/93346/ai-workplace-judgment-practice)
@@ -205,6 +205,9 @@
 - [用Gemini追WBC中華隊賽事超方便！3步驟把賽程排進你的Google行事曆](https://www.bnext.com.tw/article/90211/wbc-gemini-google-calendar-tutorial)
 
 ### 職場效率（Workplace Productivity）
+- [想讓同仁多用AI，又怕個資外洩？參考勞動部指引，6步驟訂出部門AI使用守則](https://www.bnext.com.tw/article/93605/ai-usage-policy-team-manager-guide)
+- [全公司都要AI化，我該從哪裡開始？先問自己4個問題，重新設計工作流程](https://www.bnext.com.tw/article/93581/ai-workflow-redesign-4-questions)
+- [請AI想點子，怎麼老是想到你做過的事？我用「奔馳法」找出13個新做法](https://www.bnext.com.tw/article/93536/ai-scamper-brainstorming-guide)
 - [跟海外同事開會，漏聽一段怎麼辦？讓Claude加入Google Meet，當場用中文講給你聽](https://www.bnext.com.tw/article/93525/claude-meetings-google-meet-guide)
 - [不用再翻對話！教你用Claude做「追蹤進度表」，誰負責、何時追一眼看懂](https://www.bnext.com.tw/article/93431/claude-artifact-desktop-app-guide)
 - [新人訓練不用重講！用Gemini Notebook做可搜尋、可打勾的交接手冊](https://www.bnext.com.tw/article/93433/gemini-notebook-new-employee-handbook)
@@ -365,6 +368,8 @@
 - [用Gemini追WBC中華隊賽事超方便！3步驟把賽程排進你的Google行事曆](https://www.bnext.com.tw/article/90211/wbc-gemini-google-calendar-tutorial)
 
 ### AI 隱私安全 ＆ 企業策略
+- [想讓同仁多用AI，又怕個資外洩？參考勞動部指引，6步驟訂出部門AI使用守則](https://www.bnext.com.tw/article/93605/ai-usage-policy-team-manager-guide)
+- [全公司都要AI化，我該從哪裡開始？先問自己4個問題，重新設計工作流程](https://www.bnext.com.tw/article/93581/ai-workflow-redesign-4-questions)
 - [不敢把Gmail交給AI？教你申請Muse專屬信箱，不必開放整個信箱也能整理帳單](https://www.bnext.com.tw/article/93482/meta-muse-mail-email-security-guide)
 - [年度策略怎麼訂？用AI「策略分析室」先看外部變化，再推演4種未來](https://www.bnext.com.tw/article/93234/ai-strategy-room-workflow)
 - [請AI讀網頁、PDF，小心它被「惡意下指令」！6個防護重點一次看](https://www.bnext.com.tw/article/93186/ai-prompt-injection-security-tips)
