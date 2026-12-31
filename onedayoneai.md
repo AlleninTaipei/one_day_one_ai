@@ -1,8 +1,8 @@
 # 一天一AI — 文章摘要總覽
 
 > 來源：[數位時代「一天一AI」專欄](https://www.bnext.com.tw/tags/%E4%B8%80%E5%A4%A9%E4%B8%80AI)  
-> 整理日期：2026-12-24  
-> 共計 219 篇文章，涵蓋 AI 提示詞技巧、工具應用、職場效率等主題。
+> 整理日期：2026-12-31  
+> 共計 226 篇文章，涵蓋 AI 提示詞技巧、工具應用、職場效率等主題。
 
 ---
 
@@ -10,10 +10,10 @@
 
 | 項目 | 數量 |
 |------|------|
-| 文章總數 | 219 篇 |
-| 本次新增 | 3 篇 |
+| 文章總數 | 226 篇 |
+| 本次新增 | 7 篇 |
 | 主題分類 | 8 大類 |
-| 更新日期 | 2026-12-24 |
+| 更新日期 | 2026-12-31 |
 
 ---
 
@@ -21,7 +21,19 @@
 
 保留最近 2 次更新新增的文章, 發布時間為抓取當下的相對時間.
 
-### 2026-12-24 本次新增 (3 篇)
+### 2026-12-31 本次新增 (7 篇)
+
+| 標題 | 發布時間 | 分類 | 連結 |
+|------|----------|------|------|
+| 主管打考績好難？教你用AI寫評語、訂行動計畫，讓部屬知道明年該怎麼做 | 1小時前 | 職場效率 / 提示詞技巧 | [閱讀](https://www.bnext.com.tw/article/93716/ai-performance-review-feedback-coach) |
+| 回信不用再一封封查資料！教你用Claude、ChatGPT、Gemini，讓AI找答案、擬回信 | 1天前 | 職場效率 / 工具應用 | [閱讀](https://www.bnext.com.tw/article/93700/ai-email-reply-workflow) |
+| 每個月報帳好麻煩？4步驟用Claude、ChatGPT，讓AI學會你的工作流程 | 2天前 | 工具應用 / 職場效率 | [閱讀](https://www.bnext.com.tw/article/93672/ai-record-skill-claude-chatgpt-tutorial) |
+| 年底績效自評怎麼寫？用AI避開4個常見錯誤，附改寫範例與提示詞 | 6天前 | 職場效率 / 提示詞技巧 | [閱讀](https://www.bnext.com.tw/article/93652/ai-performance-review-self-assessment) |
+| 不用從零開始做AI工具！Claude「探索」新功能，5步驟打造公司專用提問牆 | 1星期前 | 工具應用 / 職場效率 | [閱讀](https://www.bnext.com.tw/article/93619/claude-explore-custom-ai-tools) |
+| AI答案太普通，其實是提問不夠好！下載「深度提問設計師」補齊提示詞 | 1個月前 | 提示詞技巧 | [閱讀](https://www.bnext.com.tw/article/93068/deep-question-designer-prompt-writing) |
+| AI代理會不會把我的信刪光？交辦前先設好白名單和紅線，這段提示詞直接貼上 | 4個月前 | AI 隱私安全＆企業策略 / 提示詞技巧 | [閱讀](https://www.bnext.com.tw/article/91852/ai-agent-permission-safety-prompt) |
+
+### 2026-12-24 前次新增 (3 篇)
 
 | 標題 | 發布時間 | 分類 | 連結 |
 |------|----------|------|------|
@@ -29,20 +41,15 @@
 | 全公司都要AI化，我該從哪裡開始？先問自己4個問題，重新設計工作流程 | 3天前 | 職場效率 / AI 隱私安全＆企業策略 | [閱讀](https://www.bnext.com.tw/article/93581/ai-workflow-redesign-4-questions) |
 | 請AI想點子，怎麼老是想到你做過的事？我用「奔馳法」找出13個新做法 | 1星期前 | 提示詞技巧 / 職場效率 | [閱讀](https://www.bnext.com.tw/article/93536/ai-scamper-brainstorming-guide) |
 
-### 2026-12-17 前次新增 (4 篇)
-
-| 標題 | 發布時間 | 分類 | 連結 |
-|------|----------|------|------|
-| 跟海外同事開會，漏聽一段怎麼辦？讓Claude加入Google Meet，當場用中文講給你聽 | 21小時前 | 工具應用 / 職場效率 / 翻譯與語言 | [閱讀](https://www.bnext.com.tw/article/93525/claude-meetings-google-meet-guide) |
-| 孩子不愛寫生字，他用Claude Code做出國語遊戲！6個技巧教你把需求變成實用工具 | 1天前 | 工具應用 / 提示詞技巧 / 生活應用 | [閱讀](https://www.bnext.com.tw/article/93515/claude-code-app-building-prompt-tips) |
-| 不敢把Gmail交給AI？教你申請Muse專屬信箱，不必開放整個信箱也能整理帳單 | 2天前 | 工具應用 / AI 隱私安全＆企業策略 | [閱讀](https://www.bnext.com.tw/article/93482/meta-muse-mail-email-security-guide) |
-| Muse超實用用法！教你用Muse讀FB、Threads貼文，一次整理成可追蹤的靈感庫 | 5天前 | 工具應用 / 生活應用 | [閱讀](https://www.bnext.com.tw/article/93462/meta-muse-organize-facebook-threads-instagram-saves) |
-
 ---
 
 ## 主題分類
 
 ### 提示詞技巧（Prompt Engineering）
+- [主管打考績好難？教你用AI寫評語、訂行動計畫，讓部屬知道明年該怎麼做](https://www.bnext.com.tw/article/93716/ai-performance-review-feedback-coach)
+- [年底績效自評怎麼寫？用AI避開4個常見錯誤，附改寫範例與提示詞](https://www.bnext.com.tw/article/93652/ai-performance-review-self-assessment)
+- [AI答案太普通，其實是提問不夠好！下載「深度提問設計師」補齊提示詞](https://www.bnext.com.tw/article/93068/deep-question-designer-prompt-writing)
+- [AI代理會不會把我的信刪光？交辦前先設好白名單和紅線，這段提示詞直接貼上](https://www.bnext.com.tw/article/91852/ai-agent-permission-safety-prompt)
 - [請AI想點子，怎麼老是想到你做過的事？我用「奔馳法」找出13個新做法](https://www.bnext.com.tw/article/93536/ai-scamper-brainstorming-guide)
 - [孩子不愛寫生字，他用Claude Code做出國語遊戲！6個技巧教你把需求變成實用工具](https://www.bnext.com.tw/article/93515/claude-code-app-building-prompt-tips)
 - [AI能做的事，比你想的更多！3個提問方向，找出以前做不到的工作新解法](https://www.bnext.com.tw/article/93371/ai-workflow-new-solutions)
@@ -104,6 +111,9 @@
 - [這樣做，不必再幫AI擦屁股！一句「萬用提示詞」，幫你維持高效工作流](https://www.bnext.com.tw/article/90299/ai-workflow-step-plan-optimization)
 
 ### 工具應用（Tools）
+- [回信不用再一封封查資料！教你用Claude、ChatGPT、Gemini，讓AI找答案、擬回信](https://www.bnext.com.tw/article/93700/ai-email-reply-workflow)
+- [每個月報帳好麻煩？4步驟用Claude、ChatGPT，讓AI學會你的工作流程](https://www.bnext.com.tw/article/93672/ai-record-skill-claude-chatgpt-tutorial)
+- [不用從零開始做AI工具！Claude「探索」新功能，5步驟打造公司專用提問牆](https://www.bnext.com.tw/article/93619/claude-explore-custom-ai-tools)
 - [跟海外同事開會，漏聽一段怎麼辦？讓Claude加入Google Meet，當場用中文講給你聽](https://www.bnext.com.tw/article/93525/claude-meetings-google-meet-guide)
 - [孩子不愛寫生字，他用Claude Code做出國語遊戲！6個技巧教你把需求變成實用工具](https://www.bnext.com.tw/article/93515/claude-code-app-building-prompt-tips)
 - [不敢把Gmail交給AI？教你申請Muse專屬信箱，不必開放整個信箱也能整理帳單](https://www.bnext.com.tw/article/93482/meta-muse-mail-email-security-guide)
@@ -205,6 +215,11 @@
 - [用Gemini追WBC中華隊賽事超方便！3步驟把賽程排進你的Google行事曆](https://www.bnext.com.tw/article/90211/wbc-gemini-google-calendar-tutorial)
 
 ### 職場效率（Workplace Productivity）
+- [主管打考績好難？教你用AI寫評語、訂行動計畫，讓部屬知道明年該怎麼做](https://www.bnext.com.tw/article/93716/ai-performance-review-feedback-coach)
+- [回信不用再一封封查資料！教你用Claude、ChatGPT、Gemini，讓AI找答案、擬回信](https://www.bnext.com.tw/article/93700/ai-email-reply-workflow)
+- [每個月報帳好麻煩？4步驟用Claude、ChatGPT，讓AI學會你的工作流程](https://www.bnext.com.tw/article/93672/ai-record-skill-claude-chatgpt-tutorial)
+- [年底績效自評怎麼寫？用AI避開4個常見錯誤，附改寫範例與提示詞](https://www.bnext.com.tw/article/93652/ai-performance-review-self-assessment)
+- [不用從零開始做AI工具！Claude「探索」新功能，5步驟打造公司專用提問牆](https://www.bnext.com.tw/article/93619/claude-explore-custom-ai-tools)
 - [想讓同仁多用AI，又怕個資外洩？參考勞動部指引，6步驟訂出部門AI使用守則](https://www.bnext.com.tw/article/93605/ai-usage-policy-team-manager-guide)
 - [全公司都要AI化，我該從哪裡開始？先問自己4個問題，重新設計工作流程](https://www.bnext.com.tw/article/93581/ai-workflow-redesign-4-questions)
 - [請AI想點子，怎麼老是想到你做過的事？我用「奔馳法」找出13個新做法](https://www.bnext.com.tw/article/93536/ai-scamper-brainstorming-guide)
@@ -368,6 +383,7 @@
 - [用Gemini追WBC中華隊賽事超方便！3步驟把賽程排進你的Google行事曆](https://www.bnext.com.tw/article/90211/wbc-gemini-google-calendar-tutorial)
 
 ### AI 隱私安全 ＆ 企業策略
+- [AI代理會不會把我的信刪光？交辦前先設好白名單和紅線，這段提示詞直接貼上](https://www.bnext.com.tw/article/91852/ai-agent-permission-safety-prompt)
 - [想讓同仁多用AI，又怕個資外洩？參考勞動部指引，6步驟訂出部門AI使用守則](https://www.bnext.com.tw/article/93605/ai-usage-policy-team-manager-guide)
 - [全公司都要AI化，我該從哪裡開始？先問自己4個問題，重新設計工作流程](https://www.bnext.com.tw/article/93581/ai-workflow-redesign-4-questions)
 - [不敢把Gmail交給AI？教你申請Muse專屬信箱，不必開放整個信箱也能整理帳單](https://www.bnext.com.tw/article/93482/meta-muse-mail-email-security-guide)
